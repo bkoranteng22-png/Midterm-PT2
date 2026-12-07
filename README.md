@@ -1,12 +1,9 @@
 # MIDTERMPT2
+
 PROJECT OVERVIEW
 
 
-
-                      FEATURES
-
+ FEATURES
 
 
-
-
-                                SOFTWARE/TOOLS USED 
+SOFTWARE/TOOLS USED 
